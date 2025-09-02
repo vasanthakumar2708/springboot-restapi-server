@@ -1,30 +1,26 @@
-# spring-data-jpa-course
+# Spring Boot REST API Server
 
-![2](https://user-images.githubusercontent.com/40702606/103156831-dfce9b00-47a4-11eb-9551-af8ffee11bd0.png)
+A simple REST API server built with Spring Boot that demonstrates CRUD operations using a layered architecture (`Controller → Service → Repository → Model`).  
+This project can serve as a starting point for backend development and learning Spring Boot.
 
-## Course Description
+---
 
-In this course you learn everything there is to learn about Spring Data JPA allowing to build scalable backend applications backed by any relational database. Spring Data JPA is a great choice allowing to speed your development and focus on the business logic. There will be a lot of coding In this course you will learn the following:
+## Features
+- Built with Spring Boot
+- CRUD API for managing `Student` entities
+- Layered architecture (Controller, Service, Repository, Model)
+- Uses Spring Data JPA for database access
+- Easily testable with Postman or cURL
+- Configurable via `application.properties`
 
-- What is Spring Data JPA
-- Connect to a real database and not in memory DB
-- How to map classes to tables
-- Hibernate Entity Life Cycle
-- Queries
-- Paging and Sorting
-- 1 to 1 Relationships
-- 1 to Many Relationships
-- Many to Many relationships
-- Transactions
+---
 
-## Check out branches
+## Tech Stack
+- Java 17+
+- Spring Boot 3.x
+- Spring Web
+- Spring Data JPA
+- Maven
+- MySQL
 
-- `git checkout main` - the main branch is starting point
-- `git checkout section-1`
-- `git checkout section-2`
-- `git checkout section-3`
-- `git checkout section-4`
-- `git checkout section-5`
-- `git checkout section-6`
-- `git checkout section-7`
-- `git checkout section-1`
+---
