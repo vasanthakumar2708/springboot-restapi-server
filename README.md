@@ -1,4 +1,4 @@
-# Spring Boot REST API Server
+Spring Boot REST API Server
 
 A simple REST API server built with Spring Boot that demonstrates CRUD operations using a layered architecture (`Controller → Service → Repository → Model`).  
 This project can serve as a starting point for backend development and learning Spring Boot.
